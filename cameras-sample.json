@@ -1,0 +1,5 @@
+[
+   {"name":"cam1", "ip":"192.168.0.50", "username": "root", "password": "superpass"},
+   {"name":"cam2", "ip":"192.168.0.51", "username": "root", "password": "superpass"},
+   {"name":"cam3", "ip":"192.168.0.52", "username": "root", "password": "superpass"}
+]
